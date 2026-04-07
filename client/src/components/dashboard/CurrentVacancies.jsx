@@ -2,16 +2,16 @@ import React from 'react'
 import { MoreHorizontal } from 'lucide-react'
 
 const vacancies = [
-    { title: 'Financial Analyst', company: 'H&M', location: 'Remote', color: '#ef4444' },
-    { title: 'Senior Designer', company: 'Nike', location: 'New York', color: '#f97316' },
-    { title: 'Product Manager', company: 'Apple', location: 'California', color: '#000000' },
+    { title: 'Intro to AI (CS101)', company: 'Computer Science', location: 'Room 304', color: '#ef4444' },
+    { title: 'Calculus II (MA201)', company: 'Mathematics', location: 'Online', color: '#f97316' },
+    { title: 'Quantum Physics (PH301)', company: 'Physics', location: 'Lab 2', color: '#000000' },
 ]
 
 export default function CurrentVacancies() {
     return (
         <div className="card-glass current-vacancies">
             <div className="card-title">
-                Current vacancies
+                Open Courses
                 <MoreHorizontal size={20} className="text-gray-400 cursor-pointer" />
             </div>
 
